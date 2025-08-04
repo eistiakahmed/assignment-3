@@ -5,6 +5,7 @@ var area = 800;
 var number = (area * 50) / 100;
 console.log(number);
 
+
 /** Problem -02 ( Cycle or Laptop ) */
 var money = 10000;
 //write your code here
@@ -18,14 +19,14 @@ if (money >= 25000) {
 }
 
 /** Problem -03 ( Medicine Planner ) */
-var lastDay = 11;
+var lastDay = 30;
 //write your code here
 
 for (var day = 1; day <= lastDay; day++) {
   if (day % 3 === 0) {
-    console.log(day, "- medicine");
+    console.log(day + " - " + "medicine");
   } else {
-    console.log(day, "- rest");
+    console.log(day + " - " + "rest");
   }
 }
 
@@ -47,8 +48,9 @@ if (fileName[0] === "#") {
 var student = { name: "jhankar", roll: 1014, department: "cse" };
 //write your code here
 
-var result = student.name + student.roll + "." + student.department + "@ph.ac.bd";
-console.log(result); //confused
+var result =
+  student.name + student.roll + "." + student.department + "@ph.ac.bd";
+console.log(result);
 
 /** Problem 06 :  (Current Salary )  */
 var experience = 30;
